@@ -1,1 +1,2 @@
-# javascript_for_beginners
+KANAMUGIRE Peter
+L3SODA
